@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Conectando o TikTok — Alguém Clipa Isso</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Conectando o TikTok…</h1>
+  <p class="tag">Você será levado de volta ao painel do canal.</p>
+  <p>
+    Esta página só repassa a autorização do TikTok para o aplicativo interno do canal, que roda
+    no computador do responsável. Se nada acontecer, o painel não está aberto neste computador.
+  </p>
+</main>
+<script>
+  // O TikTok exige endereço https para o retorno do login; o aplicativo roda
+  // localmente. O navegador repassa o código e o state para ele, sem que
+  // nada seja enviado a este site.
+  location.replace('http://localhost:3001/tiktok/oauth/callback' + location.search);
+</script>
+</body>
+</html>
