@@ -9,13 +9,14 @@
 <body>
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="tag">Alguém Clipa Isso · Última atualização: 2 de dezembro de 2026</p>
+  <p class="tag">Alguém Clipa Isso · Última atualização: 4 de dezembro de 2026</p>
 
   <p>
-    O aplicativo <strong>Alguém Clipa Isso</strong> é uma ferramenta de uso interno do canal de
-    mesmo nome. Ele é usado apenas pelo próprio responsável do canal para publicar vídeos curtos
-    no YouTube, TikTok, Instagram e Facebook do canal e acompanhar o desempenho deles. O aplicativo não é oferecido ao público e não coleta dados
-    de espectadores.
+    O aplicativo <strong>Alguém Clipa Isso</strong> é uma ferramenta, em beta, para criadores
+    publicarem vídeos curtos originais nas próprias contas do YouTube, TikTok, Instagram e Facebook
+    e acompanharem o desempenho deles. Hoje ele é usado apenas no canal de mesmo nome. Cada
+    instalação atende um criador, que conecta as próprias contas; os dados descritos abaixo são
+    sempre os das contas desse criador. O aplicativo não coleta dados de espectadores.
   </p>
 
   <h2>Serviços de API do YouTube</h2>
@@ -53,9 +54,23 @@
 
   <h2>TikTok</h2>
   <p>
-    Com o login do TikTok, o aplicativo acessa somente a conta do canal: o nome de exibição
-    (<code>user.info.basic</code>) e o envio de vídeos como rascunho para a caixa de entrada da
-    própria conta (<code>video.upload</code>), onde o responsável revisa e publica.
+    Com o login do TikTok (Login Kit), o aplicativo acessa somente a conta que o criador conectou:
+  </p>
+  <ul>
+    <li><strong>Perfil</strong> (<code>user.info.basic</code>): nome de exibição e foto, para mostrar
+      em qual conta o vídeo será postado.</li>
+    <li><strong>Rascunho</strong> (<code>video.upload</code>): enviar o vídeo para a caixa de entrada
+      do app do TikTok, onde o criador termina a postagem.</li>
+    <li><strong>Postagem</strong> (<code>video.publish</code>): postar o vídeo na conta, somente depois
+      que o criador revisa a tela de postagem, escolhe privacidade, interações e divulgação
+      comercial e clica em Publicar.</li>
+    <li><strong>Vídeos publicados</strong> (<code>video.list</code>): ler a lista e os contadores
+      públicos dos vídeos da conta (visualizações, curtidas, comentários e compartilhamentos), para
+      o painel de métricas.</li>
+  </ul>
+  <p>
+    O acesso pode ser revogado a qualquer momento no app do TikTok, em Configurações e privacidade
+    → Segurança e permissões → Aplicativos e serviços.
   </p>
 
   <h2>Como os dados são usados</h2>
